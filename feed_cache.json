@@ -1,7 +1,7 @@
 {
-    "etag": "W/\"c2576ddbbe62912ef389c6462df15563a38fcb340aff497ca01a77d77008da43\"",
+    "etag": "W/\"e7beee21320e26719bde57cdb70c3941291eef9ae48e988c6ffb86677453b333\"",
     "modified": "",
-    "last_entry_id": "177eb57c5a4426791b8a44c25ed21d0c",
+    "last_entry_id": "8c9782c5cb212aee3a8ec40887799e74",
     "https://www.bibliaon.com/versiculo/salmos_37_5/": true,
     "https://www.bibliaon.com/versiculo/galatas_3_26/": true,
     "https://www.bibliaon.com/versiculo/1_corintios_13_12/": true,
@@ -742,5 +742,6 @@
     "8747a2a1db472db3c2f3759e68293a02": true,
     "b6a74b59fde09feb09400f2f671810f5": true,
     "fb1186b65e193c52f6d19680fe05b124": true,
-    "bc027d660369cadd1d68f7eae19cd3ba": true
+    "bc027d660369cadd1d68f7eae19cd3ba": true,
+    "8c9782c5cb212aee3a8ec40887799e74": true
 }
